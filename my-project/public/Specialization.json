@@ -1,0 +1,74 @@
+[
+  {
+    "image": "./33.png",
+    "title": "TSP & 403(b) Optimization",
+    "subtitle": "BenefitMax Blueprinting™ + TaxAdvantage Protocols",
+    "description": "Forensic analysis through our BenefitMax Blueprinting™ framework to uncover hidden value and avoid costly election mistakes. Our TaxAdvantage Protocols feature multi-phase withdrawal sequencing to turn your TSP into a tax-efficient income engine.",
+    "features": [
+      "TSP/403(b) allocation review",
+      "Advanced G Fund allocation strategies",
+      "Roth conversion optimization",
+      "Multi-phase withdrawal sequencing"
+    ]
+  },
+  {
+    "image": "./33.png",
+    "title": "Pension Maximization",
+    "subtitle": "Spousal Security Mapping™ + Survivor Planning",
+    "description": "Evaluate pension payout options to protect both retiree and spouse. Survivor benefits planning to ensure family income security with minimized costs.",
+    "features": [
+      "Pension option comparison",
+      "Spousal benefit optimization",
+      "Life insurance integration",
+      "Legacy protection planning"
+    ]
+  },
+  {
+    "image": "./11.png",
+    "title": "Federal Employee Benefits Review",
+    "subtitle": "BenefitMax Blueprinting™",
+    "description": "Comprehensive review of FEGLI, FERS, and other federal benefits to identify gaps and maximize available options for retirement and family protection.",
+    "features": [
+      "FEGLI analysis",
+      "FERS pension review",
+      "Social Security coordination",
+      "Gap and overlap detection"
+    ]
+  },
+  {
+    "image": "./66.png",
+    "title": "Tax-Efficient Retirement Planning",
+    "subtitle": "TaxAdvantage Protocols",
+    "description": "Strategies to reduce retirement tax burdens and enhance income longevity through effective tax bracket management and Roth strategies.",
+    "features": [
+      "Bracket management",
+      "Tax-loss harvesting",
+      "Roth laddering",
+      "Withdrawal optimization"
+    ]
+  },
+  {
+    "image": "./55.png",
+    "title": "Estate & Legacy Planning",
+    "subtitle": "Generational Wealth Mapping™",
+    "description": "Ensure wealth transfer is efficient, tax-optimized, and aligned with your legacy goals. Plan for both family and philanthropic giving.",
+    "features": [
+      "Will & trust review",
+      "Beneficiary designation check",
+      "Estate tax mitigation",
+      "Charitable giving strategies"
+    ]
+  },
+  {
+    "image": "./22.png",
+    "title": "Healthcare & Long-Term Care Planning",
+    "subtitle": "HealthSecure Framework™",
+    "description": "Prepare for healthcare costs in retirement with strategies to integrate Medicare, supplemental insurance, and long-term care planning.",
+    "features": [
+      "Medicare integration",
+      "Long-term care insurance review",
+      "Health Savings Account optimization",
+      "Risk mitigation for medical costs"
+    ]
+  }
+]
